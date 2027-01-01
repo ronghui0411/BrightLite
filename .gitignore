@@ -1,0 +1,9 @@
+*.exe
+*.dll
+*.zip
+*.o
+*.obj
+*.log
+Taskbar/*
+!Taskbar/settings.json
+!Taskbar/LICENSE.md
